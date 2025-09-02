@@ -1,0 +1,1 @@
+Place your wrap_la_logo.png file in this folder.
